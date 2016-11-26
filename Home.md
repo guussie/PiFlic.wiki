@@ -59,4 +59,14 @@ Now restart the process from:
 
     ./bootstrap
 
+Download the flic library from here:
+
+[https://github.com/50ButtonsEach/fliclib-linux-dist/releases](https://github.com/50ButtonsEach/fliclib-linux-dist/releases)
+
+And copy the file into the /home/pi directory
+
+Unpack the tar.gz file:
+
+    cd
+    tar xf fliclib-linux.tar.gz
 
