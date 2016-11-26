@@ -36,8 +36,8 @@ Install the correct version of bluez:
     ./configure --enable-experimental --enable-library
     
     make
-    (this will take a long time)
-    
+(this will take a long time)
+
     sudo make install
 
 It is possible that ./configure --enable-experimental --enable-library produces an automake error. In that case do the following:
