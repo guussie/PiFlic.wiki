@@ -36,7 +36,7 @@ Install the correct version of bluez:
     ./configure --enable-experimental --enable-library
     
     make
-    (this will take some time)
+    (this will take a long time)
     
     sudo make install
 
